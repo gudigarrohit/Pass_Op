@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+
+.lord-extra-bold {
+  --lord-icon-stroke-width: 10; /* tweak value */
+}
