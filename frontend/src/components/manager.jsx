@@ -164,7 +164,7 @@ const manager = () => {
             value={form.site}
             onChange={handleChange}
             placeholder="Enter the URL"
-            className="rounded-full px-6 py-2 bg-slate-50 border-2 border-green-400 focus:ring-2 focus:ring-green-500 outline-none text-lg shadow-sm"
+            className="rounded-full px-6 py-2 bg-slate-50 border-2 border-green-400 focus:ring-2 focus:ring-green-500 outline-none text-[1.2rem] shadow-sm"
             type="text"
             name="site"
             id="" />
